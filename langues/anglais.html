@@ -1,114 +1,87 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Canalettes Caves - English tour</title>
-
-<link rel="stylesheet" href="../style.css">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canalettes Caves - English tour</title>
+    <link rel="stylesheet" href="../style.css">
 </head>
-
 
 <body>
 
+    <div class="hero">
+        <div class="overlay"></div>
 
-<div class="hero">
+        <div class="content">
 
+            <h1>Canalettes Caves</h1>
+            <h2>Choose your visit</h2>
 
-<div class="overlay"></div>
+            <div class="languages">
 
+                <a href="../salles/salle.html?lang=en&salle=galerie-acces" class="retour">
+                    📖 The Access Gallery
+                </a>
 
-<div class="content">
+                <a href="../salles/salle.html?lang=en&salle=salle-fontaine" class="retour">
+                    📖 The Fountain Chamber
+                </a>
 
+                <a href="../salles/salle.html?lang=en&salle=couloir-des-cupules" class="retour">
+                    🎧 The Cupule Corridor
+                </a>
 
-<h1>
-Canalettes Caves
-</h1>
+                <a href="../salles/salle.html?lang=en&salle=salle-blanche" class="retour">
+                    🎧 The White Chamber
+                </a>
 
+                <a href="../salles/salle.html?lang=en&salle=salle-du-balcon" class="retour">
+                    🎧 The Balcony Chamber
+                </a>
 
-<h2>
-Choose your visit
-</h2>
+                <a href="../salles/salle.html?lang=en&salle=armandines" class="retour">
+                    📖 The Armandines
+                </a>
 
+                <a href="../salles/salle.html?lang=en&salle=lac-aux-atolls" class="retour">
+                    🎧 The Lake of the Atolls
+                </a>
 
+                <a href="../salles/salle.html?lang=en&salle=petit-lac" class="retour">
+                    📖 The Little Lake
+                </a>
 
-<div class="languages">
+                <a href="../salles/salle.html?lang=en&salle=salle-du-temple-angkor" class="retour">
+                    🎧 The Angkor Chamber
+                </a>
 
+                <a href="../salles/salle.html?lang=en&salle=balcon-des-tenebres" class="retour">
+                    📖 The Balcony of Darkness
+                </a>
 
+                <a href="../salles/salle.html?lang=en&salle=plafond-des-excentriques" class="retour">
+                    📖 The Ceiling of Eccentrics
+                </a>
 
-<a href="../salles/salle.html?salle=couloir-des-cupules" class="retour">
-🎧 Cupules Corridor
-</a>
+            </div>
 
+            <a href="../index.html" class="retour">
+                ← Back to languages
+            </a>
 
+        </div>
+    </div>
 
-<a href="../salles/salle.html?salle=salle-blanche" class="retour">
-🎧 White Room
-</a>
+    <script>
+        localStorage.setItem("langue", "en");
+    </script>
 
-
-
-<a href="../salles/salle.html?salle=salle-du-balcon" class="retour">
-🎧 Balcony Room
-</a>
-
-
-
-<a href="../salles/salle.html?salle=lac-aux-atolls" class="retour">
-🎧 Atolls Lake
-</a>
-
-
-
-<a href="../salles/salle.html?salle=salle-du-temple-angkor" class="retour">
-🎧 Angkor Temple Room
-</a>
-
-
-
-<a href="../salles/salle.html?salle=gouffre" class="retour">
-📖 The Abyss
-</a>
-
-
-
-<a href="../salles/salle.html?salle=plafond-des-excentriques" class="retour">
-📖 Eccentric Ceiling
-</a>
-
-
-
-</div>
-
-
-
-<a href="../index.html" class="retour">
-
-← Back to languages
-
-</a>
-
-
-
-</div>
-
-
-</div>
-
-
-
-<script>
-
-localStorage.setItem("langue", "en");
-
-</script>
-
+    <script src="/langue.js"></script>
+    <script>
+        initialiserTelechargementLangue("en");
+    </script>
 
 </body>
-
 </html>

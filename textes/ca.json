@@ -1,0 +1,66 @@
+
+{
+  "accueil": {
+    "titre": "Benvinguts a les Coves de Canalettes",
+    "sousTitre": "Deixeu-vos guiar per l’aigua, la roca i el temps",
+    "description": "Una descoberta sonora de les meravelles subterrànies de les Coves de Canalettes",
+    "info": "🎧 Visita audioguiada gratuïta • 📱 Disponible sense connexió"
+  },
+  "salles": {
+    "galerie-acces": {
+      "titre": "La Galeria d’Accés",
+      "texte": "La visita comença per una galeria de 160 metres, excavada en calcàries formades fa uns 395 milions d’anys.\n\nA mesura que avanceu, deixareu progressivament el món exterior per entrar en un univers modelat per l’aigua, la roca i el temps.\n\nAquí, tot sembla immòbil. Tanmateix, la cova continua evolucionant, molt lentament, al ritme de l’aigua que circula per la muntanya."
+    },
+    "salle-fontaine": {
+      "titre": "La Sala de la Font",
+      "texte": "Aquesta sala es va formar al voltant d’una fissura que antigament comunicava la cavitat amb la superfície del massís calcari.\n\nL’aigua s’hi va infiltrar i va anar excavant progressivament la roca, donant origen a aquesta sala.\n\nObserveu les parets: encara conserven les empremtes d’aquesta llarga història entre l’aigua i la roca."
+    },
+    "couloir-des-cupules": {
+      "titre": "El Corredor de les Cúpules",
+      "texte": "Fa uns 10 milions d’anys, un riu subterrani va començar a esculpir aquesta galeria en el marbre.\n\nQuan Edmond Delonca i els seus companys l’exploren el 1981, el pas està gairebé totalment ple de sediments. Caldrà una feina considerable per desembussar la galeria i permetre’n l’adequació.\n\nAlceu la mirada.\n\nA la volta i a les parets podeu observar petites cavitats arrodonides: les cúpules. S’han anat modelant progressivament per l’acció de l’aigua i de l’erosió.\n\nAmb el pas del temps, l’aigua també ha excavat xemeneies i galeries, transformant a poc a poc la muntanya.\n\nEdmond Delonca buscava aleshores un riu subterrani.\n\nAquí no el trobarà...\n\nPerò uns metres més endavant, farà un descobriment que canviarà la història de Canalettes: la Sala Blanca."
+    },
+    "salle-blanche": {
+      "titre": "La Sala Blanca",
+      "texte": "Descoberta el 1982 per Edmond Delonca i Henri Salvayre, la Sala Blanca deu el seu nom a la remarcable blancor de les seves concrecions.\n\nPerò mireu amb atenció: la sala no és només blanca.\n\nEls tons que observeu estan relacionats, entre altres factors, amb els minerals i òxids presents en els sediments dels estrats superiors:\n\n● Blanc: calcita relativament pura.\n● Ocre vermell: presència d’òxids de ferro.\n● Negre: presència d’òxids de manganès.\n\nUn autèntic museu subterrani\n\nLa Sala Blanca reuneix una gran varietat de formacions:\n\nEstalactites: baixen del sostre.\nEstalagmites: s’alcen des del sòl.\nCortines: l’aigua regalima per les parets i diposita progressivament calcita.\nColumnes: apareixen quan una estalactita i una estalagmita acaben per unir-se.\nGurs: petites basses naturals formades pels dipòsits de calcita.\nFistuloses, o «macarrons»: fines concrecions tubulars, buides i especialment fràgils.\n\nPreneu-vos uns segons per observar les diferents formes que us envolten.\n\nCadascuna és el resultat d’una combinació particular entre l’aigua, la roca i el temps.\n\nUn descobriment difícil d’assolir\n\nLa Sala Blanca se situa 12 metres més avall que una part més antiga de la cova, descoberta 30 anys abans.\n\nPer permetre’n l’accés, va caldre desembussar un pas obstruït per blocs de pedra a conseqüència d’un esfondrament.\n\nUna feina considerable que ha permès finalment unir les diferents parts de la cova i fer accessible aquesta sala al públic."
+    },
+    "salle-du-balcon": {
+      "titre": "La Sala del Balcó",
+      "texte": "Entreu ara en una part de la cova descoberta ja el 1951.\n\nEn aquella època, els espeleòlegs accedien a aquesta zona des del fons de les galeries avui obertes al públic.\n\nPerò nombrosos esllavissaments feien la progressió especialment difícil. No aniran més lluny.\n\nAquest és un dels motius pels quals la Sala Blanca, tot i trobar-se molt a prop, no serà descoberta fins a diverses dècades més tard.\n\nUna sala nascuda d’un esfondrament\n\nLa Sala del Balcó és una sala d’esfondrament.\n\nAlceu la mirada: podreu distingir una gran fissura que testimonia el lloc on probablement es trobava el sostre abans d’aquest esdeveniment geològic, en el moment de la formació dels Pirineus.\n\nAquest esfondrament va obrir una immensa cavitat, avui dominada per un autèntic cel d’estalactites.\n\nA sota, podeu observar el marbre rosa de Vilafranca, roca emblemàtica d’aquest sector.\n\nTot continuant el camí cap al Llac dels Atols, vorejareu aquesta paret de marbre brut.\n\nPassareu llavors sota una impressionant llosa suspesa: un tros d’estrat desprès de la volta i avui fixat per la calcita.\n\nPreneu-vos el temps d’alçar la mirada: la cova també explica la seva història en les seves fractures i esfondraments."
+    },
+    "armandines": {
+      "titre": "Les Armandines",
+      "texte": "Mireu aquestes sorprenents columnes de platets.\n\nAnomenades les Armandines, donen testimoni de les variacions del clima i de la circulació de l’aigua al llarg del temps.\n\nLa seva forma s’ha construït progressivament.\n\nDurant els períodes més humits, l’aigua carregada de calcita circula més i diposita noves capes minerals.\n\nQuan les condicions es tornen més seques, els dipòsits s’alenteixen.\n\nAquests canvis successius creen els diferents platets que podeu observar avui.\n\nCada capa és així la petjada d’un període de la història de la cova."
+    },
+    "lac-aux-atolls": {
+      "titre": "El Llac dels Atols",
+      "texte": "El Llac dels Atols: un jardí mineral\n\nUna de les formacions més sorprenents de Canalettes.\n\nEl Llac dels Atols deu el seu nom a les petites formacions minerals que emergeixen de l’aigua.\n\nEs van formar molt lentament gràcies al dipòsit progressiu de carbonat de calci sobre els blocs de roca calcària submergits.\n\nEl seu aspecte recorda de vegades petits atols coral·lins, o fins i tot petites coliflors petrificades.\n\nAquí, no hi ha vegetació...\n\nI tanmateix, aquest paisatge sembla un autèntic jardí mineral.\n\nL’aigua del llac es manté a una temperatura d’uns 10 °C durant tot l’any.\n\nEncara que tot sembli immòbil, la natura continua avui la seva obra, dipositant lentament noves capes minerals."
+    },
+    "petit-lac": {
+      "titre": "El petit llac",
+      "texte": "Sovint oblidat pels visitants, aquest llac mereix, tanmateix, que ens hi aturem una estona.\n\nAquesta part de la cova també aplega una gran diversitat de formacions: estalactites, estalagmites, columnes i gours al terra, així com belles cortines, més gruixudes que les que heu pogut observar al llarg del recorregut principal.\n\nTambé hi podreu trobar les formacions en forma de «coliflor», que ja heu vist al Llac dels Atols.\n\nI si observeu amb atenció, potser descobrireu formacions encara més delicades: les estalactites fistuloses i les excèntriques, les formes de les quals de vegades poden sorprendre per la seva finor i originalitat.\n\nDediqueu uns instants a observar aquesta diversitat: aquí també, l’aigua ha deixat la seva empremta a la roca, lentament, al llarg del temps."
+    },
+    "salle-du-temple-angkor": {
+      "titre": "La Sala d’Angkor",
+      "texte": "Us trobeu ara al cor de les Coves de Canalettes, a uns 500 metres de l’entrada.\n\nAmb els seus 60 metres de diàmetre, aquesta immensa sala és un dels espais més espectaculars de la visita.\n\nPer damunt vostre hi ha uns 300 metres de roca.\n\nImagineu: una massa de roca equivalent a la torre Eiffel us separa de la superfície.\n\nUn decorat esculpit pel temps\n\nLa sala es va formar al llarg de la història geològica del massís i després es va anar guarnint progressivament de concrecions.\n\nEl seu nom fa referència al cèlebre temple khmer d’Angkor, a Cambodja. Les impressionants dimensions de la sala, la seva arquitectura natural i les formes esculpides per les concrecions evoquen, per a alguns, els grans espais i els monuments d’aquest emblemàtic indret.\n\nAl fons de la sala, observeu les impressionants Orgues, així com certes formacions que evoquen les línies de la Sagrada Família, cèlebre basílica ideada per l’arquitecte català Antoni Gaudí.\n\nTambé podreu descobrir la Columna de Martel, anomenada així en homenatge a Édouard-Alfred Martel, considerat el pare de l’espeleologia moderna.\n\nLes anàlisis fetes mitjançant extracció de testimonis i datació per radiocronologia d’urani-tori han permès datar-ne el nucli en uns 350 000 anys (contemporani de l’home de Tautavel).\n\nA escala d’una vida humana, aquesta durada sembla immensa.\n\nA escala d’una cova, però, no és més que una etapa de la seva història.\n\nUna sala que ressona\n\nLa Sala del Temple d’Angkor posseeix també una acústica excepcional.\n\nHa acollit, entre d’altres, artistes i esdeveniments musicals, com ara el Festival Pau Casals de Prada, així com creacions de Daniel Tosi.\n\nEn aquesta immensa sala, la cova no es descobreix només amb els ulls."
+    },
+    "balcon-des-tenebres": {
+      "titre": "El Balcó de les Tenebres",
+      "texte": "Un panorama vertiginós sobre les profunditats de la Terra\n\nEl Balcó de les Tenebres és un promontori natural situat a la vora de la majestuosa sala del Dom Roig.\n\nPer damunt vostre es troben antigues pedreres de marbre de Vilafranca.\n\nDes d’aquest impressionant mirador, podeu contemplar l’imponent Avenc Sense Fons, un pou vertiginós que sembla enfonsar-se directament a les entranyes de la muntanya.\n\nAquestes formacions espectaculars són fruit de convulsions geològiques esdevingudes fa uns 40 milions d’anys.\n\nEn aquella època, les forces titàniques de la Terra van fissurar i esculpir el massís, donant origen a aquesta immensa cavitat subterrània.\n\nLa volta del Balcó de les Tenebres s’eleva a uns 30 metres d’altura, mentre que l’Avenc Sense Fons s’enfonsa a una profunditat de 40 metres.\n\nUna cova molt més àmplia\n\nPerò l’exploració no s’acaba aquí.\n\nMés enllà del recorregut condicionat, la cova es prolonga al llarg de més d’una trentena de quilòmetres coneguts fins avui.\n\nAquesta xarxa subterrània revela galeries misterioses, rius subterranis i nombroses formacions minerals.\n\nEl recorregut que acabeu de descobrir només representa, doncs, una petita part de la immensa xarxa que s’estén sota la muntanya.\n\nLa resta es pot descobrir practicant l’espeleologia."
+    },
+    "plafond-des-excentriques": {
+      "titre": "El Sostre de les Excèntriques",
+      "texte": "Per acabar el vostre viatge, alceu la mirada.\n\nHi observeu les excèntriques, concrecions sorprenents el creixement de les quals no segueix la direcció habitual de les estalactites.\n\nEn comptes de baixar simplement cap al sòl, poden desenvolupar-se en diferents direccions, formant filaments i formes de vegades sorprenents.\n\nEl seu creixement depèn, entre altres factors, de la manera com l’aigua circula per minúscules fissures i canals de la roca, dels moviments de l’aire i de la presència de minerals.\n\nAmb el temps, aquests dipòsits de calcita dibuixen una autèntica xarxa mineral. Mireu amb atenció...\n\nPotser reconeixereu un cavall de cristall, un nus de fada, un trapezi... O potser hi veureu alguna cosa ben diferent.\n\nAquí, correspon a la vostra imaginació acabar l’obra.\n\nA l’altra banda de la passarel·la, podeu observar unes draperies fines i allargades, formades per l’aigua que ha anat lliscant per aquest sostre inclinat. Són tan fines que deixen passar la llum.\n\nEl final del viatge\n\nEl vostre descobriment de les Coves de Canalettes acaba aquí.\n\nAl llarg del recorregut, heu descobert una petita part d’aquest món subterrani modelat per l’aigua, la roca i el temps.\n\nDes de les primeres exploracions fins als descobriments d’Edmond Delonca i els seus companys d’aventura, des de les grans sales fins a les concrecions més delicades, cada formació explica una història que es mesura en milers, i de vegades en milions d’anys.\n\nI, tanmateix, la cova continua viva.\n\nL’aigua continua el seu camí per la muntanya, dipositant imperceptiblement noves capes de calcita i transformant encara, lentament, aquest paisatge subterrani.\n\nNomés heu descobert una part del que s’amaga sota els vostres peus.\n\nPer tant, abans de retrobar la llum del dia, preneu-vos un darrer instant per mirar al vostre voltant...\n\nI recordeu: aquí, el temps no es compta en anys, sinó en milions d’anys.\n\nGràcies per la vostra visita a les Coves de Canalettes."
+    }
+  },
+  "navigation": {
+    "precedent": "← Anterior",
+    "suivant": "Següent →",
+    "changerLangue": "🌐 Canviar d’idioma"
+  },
+  "interface": {
+    "etape": "Etapa",
+    "sur": "de",
+    "erreurSalle": "Error: sala no trobada",
+    "erreurChargement": "Error de càrrega"
+  }
+}

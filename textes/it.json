@@ -1,0 +1,66 @@
+
+{
+  "accueil": {
+    "titre": "Benvenuti alle Grotte di Canalettes",
+    "sousTitre": "Durante la visita, fatevi guidare dall'acqua, dalla roccia e dal tempo.",
+    "description": "Prendetevi il tempo di guardarvi intorno: alcune formazioni sono sopra di voi, altre ai vostri piedi. Scoprite la grotta guardando in alto, non solo davanti a voi.",
+    "info": "🎧 Visita audioguidata gratuita • 📱 Disponibile offline"
+  },
+  "salles": {
+    "galerie-acces": {
+      "titre": "La Galleria d'Accesso",
+      "texte": "La visita inizia con una galleria di 160 metri, scavata nel calcare formatosi circa 395 milioni di anni fa.\n\nLasciatevi alle spalle il mondo esterno per entrare in un universo modellato dall'acqua, dalla roccia e dal tempo.\n\nQui tutto sembra immobile. Eppure la grotta continua a cambiare, molto lentamente, al ritmo dell'acqua che scorre nella montagna."
+    },
+    "salle-fontaine": {
+      "titre": "La Sala della Fontana",
+      "texte": "Questa sala si è formata attorno a una fenditura che un tempo collegava la cavità alla superficie del massiccio calcareo.\n\nL'acqua vi si è infiltrata e ha scavato progressivamente la roccia, dando origine a questa sala.\n\nOsservate le pareti: portano ancora le tracce di questa lunga storia tra l'acqua e la roccia."
+    },
+    "couloir-des-cupules": {
+      "titre": "Il Corridoio delle Coppelle",
+      "texte": "Circa 10 milioni di anni fa, un fiume sotterraneo iniziò a scolpire questa galleria nel marmo.\n\nQuando Edmond Delonca e i suoi compagni la esplorarono nel 1981, il passaggio era quasi completamente pieno di sedimenti. Ci volle molto lavoro per liberare e attrezzare la galleria.\n\nAlzate lo sguardo.\n\nSulla volta e sulle pareti si vedono piccole cavità arrotondate: le coppelle. Sono state modellate gradualmente dall'azione dell'acqua e dall'erosione.\n\nNel corso del tempo, l'acqua ha anche scavato camini e gallerie, trasformando a poco a poco la montagna.\n\nEdmond Delonca cercava allora un fiume sotterraneo.\n\nNon lo troverà...\n\nMa qualche metro più avanti scoprirà qualcosa che cambierà la storia delle Grotte di Canalettes: la Sala Bianca."
+    },
+    "salle-blanche": {
+      "titre": "La Sala Bianca",
+      "texte": "Scoperta nel 1982 da Edmond Delonca e Henri Salvayre, la Sala Bianca deve il suo nome allo straordinario candore delle sue concrezioni.\n\nMa guardate con attenzione: la sala non è soltanto bianca.\n\nLe tonalità che vedete sono legate soprattutto agli ossidi presenti nei sedimenti degli strati superiori:\n\n● Bianco: calcite relativamente pura.\n● Rosso ocra: presenza di ossidi di ferro.\n● Nero: presenza di ossidi di manganese.\n\nUn vero museo sotterraneo\n\nLa Sala Bianca contiene una grande varietà di formazioni:\n\nStalattiti: scendono dal soffitto.\nStalagmiti: si innalzano dal suolo.\nDrappeggi: l'acqua scorre lungo le pareti e deposita progressivamente calcite.\nColonne: si formano quando una stalattite e una stalagmite finalmente si uniscono.\nVaschette calcaree: piccoli bacini naturali formati dai depositi di calcite.\nCannucce, o «maccheroni»: sottili formazioni tubolari, cave e particolarmente fragili.\n\nPrendetevi qualche secondo per osservare le varie forme che vi circondano.\n\nCiascuna è il risultato di una particolare combinazione di acqua, roccia e tempo.\n\nUna scoperta difficile da raggiungere\n\nLa Sala Bianca si trova 12 metri più in basso rispetto a una parte della grotta scoperta circa 30 anni prima.\n\nPer consentirne l'accesso è stato necessario liberare un passaggio ostruito dai detriti di un crollo.\n\nÈ stato un lavoro considerevole che ha infine permesso di collegare le diverse parti della grotta e di rendere questa sala accessibile al pubblico."
+    },
+    "salle-du-balcon": {
+      "titre": "La Sala del Balcone",
+      "texte": "State entrando in una parte della grotta scoperta già nel 1951.\n\nA quell'epoca, gli speleologi raggiungevano questa zona dall'ultimo tratto delle gallerie, oggi aperte al pubblico.\n\nMa numerosi crolli resero la progressione particolarmente difficile. Gli speleologi non andarono oltre.\n\nQuesto è il motivo principale per cui la Sala Bianca, pur essendo vicina, sarà scoperta solo diversi decenni più tardi.\n\nUna sala nata da un crollo\n\nLa Sala del Balcone è una cavità di crollo.\n\nAlzate lo sguardo: potrete scorgere una grande fenditura che indica probabilmente il punto in cui si trovava il soffitto prima di questo evento geologico, nel periodo della formazione dei Pirenei.\n\nQuesto crollo ha aperto un'immensa cavità, oggi sovrastata da un cielo di stalattiti.\n\nSotto, potete osservare il marmo rosa di Villefranche, roccia emblematica di questa zona.\n\nProseguendo verso il Lago degli Atolli, costeggerete questa parete di marmo grezzo.\n\nPasserete poi sotto un'imponente lastra sospesa: un frammento di strato staccatosi dalla volta e oggi saldato dalla calcite.\n\nPrendetevi il tempo di guardare in alto: la grotta racconta la propria storia anche nelle sue fratture e nei suoi crolli."
+    },
+    "armandines": {
+      "titre": "Le Armandines",
+      "texte": "Guardate queste stupefacenti colonne a gradoni.\n\nSoprannominate «Armandines», testimoniano le variazioni del clima e del flusso dell'acqua nel corso del tempo.\n\nLa loro forma si è definita progressivamente.\n\nNei periodi più umidi, l'acqua carica di calcite scorre più abbondantemente e deposita nuovi strati minerali.\n\nQuando l'umidità diminuisce, i depositi rallentano.\n\nQuesti cambiamenti danno forma ai gradoni che potete osservare oggi.\n\nOgni strato ricorda, quindi, un periodo nella storia della grotta."
+    },
+    "lac-aux-atolls": {
+      "titre": "Il Lago degli Atolli",
+      "texte": "Il Lago degli Atolli: un giardino minerale\n\nUna delle formazioni più sorprendenti delle Grotte di Canalettes.\n\nIl Lago degli Atolli deve il suo nome alle piccole formazioni minerali che emergono dall'acqua.\n\nSi sono formate molto lentamente grazie al deposito progressivo di carbonato di calcio sui blocchi di roccia calcarea sommersi.\n\nIl loro aspetto ricorda a volte piccoli atolli corallini, o anche dei cavolfiori pietrificati.\n\nQui non c'è vegetazione...\n\nEppure questo paesaggio sembra un vero giardino minerale.\n\nL'acqua del lago rimane a una temperatura di circa 10 °C tutto l'anno.\n\nAnche se tutto sembra immobile, la natura prosegue ancora oggi la sua opera, depositando lentamente nuovi strati minerali."
+    },
+    "petit-lac": {
+      "titre": "Il Piccolo Lago",
+      "texte": "Spesso trascurato dai visitatori, questo lago merita tuttavia che ci si soffermi a osservarlo.\n\nAnche questa parte della grotta presenta una grande varietà di concrezioni: stalattiti, stalagmiti, colonne e vaschette sul pavimento, ma anche splendide cortine, più spesse di quelle che avete potuto osservare lungo il percorso principale.\n\nPotrete ritrovare anche le formazioni a forma di «cavolfiore», già osservate al Lago degli Atolli.\n\nE se osservate attentamente, potreste scoprire formazioni ancora più delicate: le stalattiti a tubicino e quelle eccentriche, le cui forme possono talvolta sorprendere per la loro finezza e originalità.\n\nPrendetevi qualche istante per osservare questa varietà: anche qui l'acqua ha lasciato lentamente la sua impronta nella roccia, nel corso del tempo."
+    },
+    "salle-du-temple-angkor": {
+      "titre": "La Sala di Angkor",
+      "texte": "Vi trovate ora nel cuore delle Grotte di Canalettes, a circa 500 metri dall'ingresso.\n\nCon i suoi 60 metri di diametro, questa immensa sala è tra gli spazi più spettacolari della visita.\n\nSopra di voi si trovano circa 300 metri di roccia.\n\nImmaginate: una massa di roccia solida, alta come la Torre Eiffel, vi separa dalla superficie.\n\nUno scenario scolpito dal tempo\n\nLa sala si è formata nel corso della storia geologica del massiccio, per poi ornarsi progressivamente di concrezioni.\n\nIl suo nome fa riferimento al celebre tempio khmer di Angkor, in Cambogia. Le dimensioni impressionanti della sala, la sua architettura naturale e le forme scolpite dalle concrezioni evocano, per alcuni, i grandi spazi e i monumenti di questo sito emblematico.\n\nIn fondo alla sala, osservate le imponenti Canne d'Organo, oltre ad alcune formazioni che evocano le linee della Sagrada Família, la celebre basilica ideata dall'architetto catalano Antoni Gaudí.\n\nPotrete inoltre scoprire la Colonna di Martel, così chiamata in omaggio a Édouard-Alfred Martel, considerato il padre della speleologia moderna.\n\nLe analisi mediante carotaggio e datazione radiocronologica uranio-torio hanno datato il suo nucleo centrale a circa 350.000 anni fa (contemporaneo dell'Uomo di Tautavel).\n\nUn tempo immenso al confronto di una vita umana.\n\nMa nella vita di una grotta, solo una tappa della sua storia.\n\nUna sala che risuona\n\nLa Sala del Tempio di Angkor possiede inoltre un'acustica eccezionale.\n\nHa ospitato artisti e manifestazioni musicali, tra cui il Festival Pablo Casals di Prades, nonché creazioni di Daniel Tosi.\n\nIn questa immensa sala, la grotta non si scopre solo con gli occhi."
+    },
+    "balcon-des-tenebres": {
+      "titre": "Il Balcone delle Tenebre",
+      "texte": "Un panorama vertiginoso sulle profondità della Terra\n\nIl Balcone delle Tenebre è un promontorio naturale situato al margine della maestosa sala della Cupola Rossa.\n\nSopra di voi si trovano le antiche cave di marmo di Villefranche.\n\nDa questo suggestivo punto di osservazione, potete contemplare l'impressionante Baratro Senza Fondo, un pozzo vertiginoso che sembra sprofondare nelle viscere della montagna.\n\nQuesti spazi spettacolari sono il frutto di sconvolgimenti geologici avvenuti circa 40 milioni di anni fa.\n\nA quell'epoca, le forze titaniche della Terra hanno spaccato e scolpito il massiccio, dando origine a questa immensa cavità sotterranea.\n\nLa volta del Balcone delle Tenebre si innalza a circa 30 metri di altezza, mentre il Baratro Senza Fondo sprofonda fino a 40 metri di profondità.\n\nUna grotta ancora più vasta\n\nMa l'esplorazione non finisce qui.\n\nOltre il percorso attrezzato, la grotta si estende per più di trenta chilometri conosciuti fino a oggi.\n\nQuesta rete sotterranea contiene gallerie misteriose, fiumi sotterranei e numerose formazioni minerali.\n\nIl percorso che avete appena scoperto rappresenta quindi solo una piccola parte dell'immensa rete che si sviluppa sotto la montagna.\n\nIl resto, lo scopriranno gli speleologi."
+    },
+    "plafond-des-excentriques": {
+      "titre": "Il Soffitto delle Eccentriche",
+      "texte": "Per concludere il vostro viaggio, alzate lo sguardo.\n\nQui potete vedere le eccentriche, formazioni incredibili la cui crescita non segue la normale direzione delle stalattiti.\n\nInvece di scendere semplicemente verso il suolo, possono svilupparsi in diverse direzioni, dando vita a filamenti e figure a volte sorprendenti.\n\nLa loro crescita dipende soprattutto da come l'acqua scorre nelle minuscole fessure e nei canali della roccia, dai movimenti dell'aria e dalla presenza di minerali.\n\nCon il tempo, questi depositi di calcite disegnano una vera rete minerale. Guardate attentamente...\n\nForse riconoscerete un cavallo di cristallo, una ciocca di capelli, un trapezio... O forse vedrete tutt'altro.\n\nQui spetta alla vostra immaginazione completare l'opera.\n\nLa fine del viaggio\n\nIl vostro viaggio nelle Grotte di Canalettes si conclude qui.\n\nDurante la vostra visita, avete esplorato una piccola parte di questo mondo sotterraneo modellato dall'acqua, dalla roccia e dal tempo.\n\nDalle prime esplorazioni alle scoperte di Edmond Delonca e dei suoi compagni d'avventura, dalle grandi sale alle formazioni più delicate, tutto racconta una storia che si misura in millenni o in milioni di anni.\n\nEppure la grotta continua a vivere.\n\nL'acqua prosegue il suo cammino nella montagna, depositando in modo impercettibile nuovi strati di calcite e trasformando ancora, lentamente, questo paesaggio sotterraneo.\n\nAvete scoperto solo una parte di quello che è sotto i vostri piedi.\n\nPrima di tornare alla luce del giorno, prendetevi un ultimo istante per guardarvi intorno...\n\nE ricordate: qui il tempo non si conta in anni, ma in milioni di anni.\n\nGrazie per aver visitato le Grotte di Canalettes."
+    }
+  },
+  "navigation": {
+    "precedent": "← Precedente",
+    "suivant": "Successivo →",
+    "changerLangue": "🌐 Cambia lingua"
+  },
+  "interface": {
+    "etape": "Tappa",
+    "sur": "di",
+    "erreurSalle": "Errore: sala non trovata",
+    "erreurChargement": "Errore di caricamento"
+  }
+}

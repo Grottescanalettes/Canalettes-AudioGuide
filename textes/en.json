@@ -1,56 +1,71 @@
+
 {
-  "couloir-des-cupules": {
-    "titre": "Cupules Corridor",
-    "texte": "Discover the first remarkable formations of the underground journey."
+  "accueil": {
+    "titre": "Canalettes Caves",
+    "sousTitre": "Let yourself be guided by water, rock and time",
+    "description": "An audio exploration of the underground wonders of the Canalettes Caves",
+    "info": "🎧 Free audio tour • 📱 Available offline"
   },
-
-  "salle-blanche": {
-    "titre": "White Room",
-    "texte": "Discover this beautiful chamber and its bright mineral formations shaped over thousands of years."
+  "salles": {
+    "galerie-acces": {
+      "titre": "The Access Gallery",
+      "texte": "Your visit begins with a 160-metre gallery, carved into limestone formed approximately 395 million years ago.\n\nAs you move forward, you gradually leave the outside world behind and enter a universe shaped by water, rock and time.\n\nHere, everything seems motionless. Yet the cave is still evolving, very slowly, to the rhythm of the water flowing through the mountain."
+    },
+    "salle-fontaine": {
+      "titre": "The Fountain Chamber",
+      "texte": "This chamber formed around a fissure that once connected the cavity to the surface of the limestone massif.\n\nWater seeped into it and gradually carved out the rock, giving rise to this chamber.\n\nLook closely at the walls: they still bear the marks of this long history involving water and rock."
+    },
+    "couloir-des-cupules": {
+      "titre": "The Cupule Corridor",
+      "texte": "About 10 million years ago, an underground river began to sculpt this gallery into the marble.\n\nWhen Edmond Delonca and his companions explored it in 1981, the passage was almost completely filled with sediment. It took considerable work to clear the gallery and make its development possible.\n\nLook up.\n\nOn the vault and the walls, you can see small rounded cavities: the cupules. They were gradually shaped by the action of water and erosion.\n\nOver time, the water also carved out chimneys and galleries, slowly transforming the mountain.\n\nEdmond Delonca was at the time searching for an underground river.\n\nHe would not find it here...\n\nBut a few metres further on, he would make a discovery that would change the history of the Canalettes: the White Chamber.",
+      "audio": "/audios/en/couloir-des-cupules.mp3"
+    },
+    "salle-blanche": {
+      "titre": "The White Chamber",
+      "texte": "Discovered in 1982 by Edmond Delonca and Henri Salvayre, the White Chamber owes its name to the remarkable whiteness of its formations.\n\nBut look carefully: the chamber is not only white.\n\nThe shades you see are related in particular to the oxides present in the sediments of the upper strata:\n\nWhite: relatively pure calcite.\n\nRed ochre: presence of iron oxides.\n\nBlack: presence of manganese oxides.\n\nA true underground museum\n\nThe White Chamber brings together a wide variety of formations:\n\nStalactites: they hang down from the ceiling.\n\nStalagmites: they rise up from the floor.\n\nDraperies: water runs down the walls and gradually deposits calcite.\n\nColumns: they appear when a stalactite and a stalagmite eventually meet.\n\nRimstones: small natural pools formed by calcite deposits.\n\nSoda straws, or “macaronis”: fine, tubular formations, hollow and particularly fragile.\n\nTake a few seconds to observe the different shapes around you.\n\nEach one is the result of a particular combination of water, rock and time.\n\nA hard-to-reach discovery\n\nThe White Chamber lies 12 metres below an older part of the cave, discovered 30 years earlier.\n\nTo make it accessible, a passage blocked by rocks following a collapse had to be cleared.\n\nIt was a considerable undertaking, which ultimately connected the different parts of the cave and made this chamber accessible to the public.",
+      "audio": "/audios/en/salle-blanche.mp3"
+    },
+    "salle-du-balcon": {
+      "titre": "The Balcony Chamber",
+      "texte": "You are now entering a part of the cave discovered as early as 1951.\n\nAt that time, cavers reached this area from the far end of the galleries that are now open to the public.\n\nBut numerous rockfalls made progress particularly difficult. The cavers would go no further.\n\nThis is mainly why the White Chamber, although located nearby, would only be discovered several decades later.\n\nA chamber born from a collapse\n\nLook up: you will be able to make out a large fissure that shows where the ceiling probably stood before this geological event, at the time the Pyrenees were formed.\n\nThis collapse opened up an immense cavity, now dominated by a veritable sky of stalactites.\n\nBelow, you can see the pink Villefranche marble, the emblematic rock of this area.\n\nAs you continue towards the Lake of the Atolls, you will walk alongside this wall of raw marble.\n\nYou will then pass beneath an impressive suspended slab: a piece of rock stratum that broke away from the vault and is now held in place by calcite.\n\nTake the time to look up: the cave also tells its story through its fractures and collapses.",
+      "audio": "/audios/en/salle-du-balcon.mp3"
+    },
+    "armandines": {
+      "titre": "The Armandines",
+      "texte": "Look at these astonishing tiered columns.\n\nNicknamed the Armandines, they bear witness to variations in climate and water flow over time.\n\nTheir shape was built up gradually.\n\nDuring wetter periods, calcite-laden water flows more abundantly and deposits new mineral layers.\n\nWhen conditions become drier, deposits slow down.\n\nThese successive changes create the different tiers you can see today.\n\nEach layer is thus a trace of a period in the history of the cave."
+    },
+    "lac-aux-atolls": {
+      "titre": "The Lake of the Atolls",
+      "texte": "The Lake of the Atolls: A Mineral Garden\n\nOne of the most astonishing formations in the Canalettes.\n\nThe Lake of the Atolls takes its name from the small mineral formations that emerge from the water.\n\nThey formed very slowly through the gradual deposit of calcium carbonate on submerged blocks of limestone.\n\nTheir appearance sometimes recalls small coral atolls, or even petrified cauliflowers.\n\nHere, there is no vegetation...\n\nAnd yet this landscape looks like a true mineral garden.\n\nThe water in the lake stays at a temperature of about 10 °C all year round.\n\nEven though everything seems frozen in place, nature is still at work today, slowly depositing new mineral layers.",
+      "audio": "/audios/en/lac-aux-atolls.mp3"
+    },
+    "petit-lac": {
+      "titre": "The Little Lake",
+      "texte": "Often overlooked by visitors, this lake is nevertheless well worth taking the time to explore.\n\nThis part of the cave also brings together a wide variety of formations: stalactites, stalagmites, columns and rimstone pools on the floor, as well as beautiful flowstone draperies, thicker than those you may have seen along the main route.\n\nYou will also find the cauliflower-shaped formations already seen at the Lake of Atolls.\n\nAnd if you look carefully, you may discover even more delicate formations: soda straws and helictites, whose shapes can sometimes surprise you with their fineness and originality.\n\nTake a few moments to observe this diversity: here too, water has slowly left its mark on the rock, over the course of time"
+    },
+    "salle-du-temple-angkor": {
+      "titre": "The Angkor Chamber",
+      "texte": "You are now at the heart of the Canalettes Caves, about 500 metres from the entrance.\n\nWith a diameter of 60 metres, this immense chamber is among the most spectacular spaces on the tour.\n\nAbove you lie approximately 300 metres of rock.\n\nImagine: a mass of mountain equivalent to the height of the Eiffel Tower, in solid rock, separates you from the surface.\n\nA setting sculpted by time\n\nThe chamber was formed over the geological history of the massif, then gradually adorned with formations.\n\nIts name refers to the famous Khmer temple of Angkor in Cambodia. The chamber's impressive dimensions, its natural architecture and the shapes sculpted by the formations evoke, for some, the vast spaces and monuments of that emblematic site.\n\nAt the back of the chamber, look at the impressive Organ Pipes, as well as certain formations that recall the lines of the Sagrada Família, the famous basilica designed by the Catalan architect Antoni Gaudí.\n\nYou can also discover the Martel Column, named in honour of Édouard-Alfred Martel, considered the father of modern speleology.\n\nUranium-thorium radiochronological core sampling has dated its core to approximately 350,000 years (contemporary with Tautavel Man).\n\nOn the scale of a human life, this span seems immense.\n\nOn the scale of a cave, however, it is only one stage in its history.\n\nA chamber that resonates\n\nThe Angkor Temple Chamber also has exceptional acoustics.\n\nIt has notably hosted artists and musical events, including the Pablo Casals Festival of Prades, as well as works by Daniel Tosi.\n\nIn this immense chamber, it is not only with the eyes that you discover the cave.",
+      "audio": "/audios/en/salle-du-temple-angkor.mp3"
+    },
+    "balcon-des-tenebres": {
+      "titre": "The Balcony of Darkness",
+      "texte": "A dizzying panorama of the depths of the Earth\n\nThe Balcony of Darkness is a natural promontory at the edge of the majestic Red Dome chamber.\n\nAbove you lie old Villefranche marble quarries.\n\nFrom this striking vantage point, you can gaze upon the impressive Bottomless Pit, a vertiginous shaft that seems to plunge straight into the bowels of the mountain.\n\nThese spectacular formations are the result of geological upheavals that occurred around 40 million years ago.\n\nAt that time, the titanic forces of the Earth cracked and sculpted the massif, giving rise to this immense underground cavity.\n\nThe vault of the Balcony of Darkness rises to a height of about 30 metres, while the Bottomless Pit plunges to a depth of 40 metres.\n\nA much larger cave\n\nBut the exploration does not end here.\n\nBeyond the developed route, the cave extends for more than thirty kilometres known to date.\n\nThis underground network reveals mysterious galleries, underground rivers and numerous mineral formations.\n\nThe route you have just discovered therefore represents only a small part of the immense network that stretches beneath the mountain.\n\nThe rest is to be discovered through caving."
+    },
+    "plafond-des-excentriques": {
+      "titre": "The Ceiling of Eccentrics",
+      "texte": "To end your journey, look up.\n\nHere you can see eccentrics, astonishing formations whose growth does not follow the usual direction of stalactites.\n\nInstead of simply descending towards the ground, they can grow in different directions, forming filaments and sometimes surprising shapes.\n\nTheir growth depends notably on how water circulates through tiny fissures and channels in the rock, on air movements, and on the presence of minerals.\n\nOver time, these calcite deposits draw a true mineral network. Look closely...\n\nPerhaps you will recognise a crystal horse, a fairy knot, a trapeze... Or perhaps you will see something else entirely.\n\nHere, it is up to your imagination to finish the work.\n\nYour discovery of the Canalettes Caves ends here.\n\nOver the course of your visit, you have discovered a small part of this underground world shaped by water, rock and time.\n\nFrom the first explorations to the discoveries of Edmond Delonca and his fellow adventurers, from the great chambers to the most delicate formations,\neverything tells a story measured in thousands, sometimes millions, of years.\n\nAnd yet, the cave is still alive.\n\nWater continues its course through the mountain, imperceptibly depositing new layers of calcite and slowly transforming this underground landscape.\n\nYou have only discovered a part of what lies beneath your feet.\n\nSo, before returning to daylight, take one last moment to look around you...\n\nAnd remember: here, time is not counted in years, but in millions of years.\n\nThank you for visiting the Canalettes Caves."
+    }
   },
-
-  "salle-du-balcon": {
-    "titre": "Balcony Room",
-    "texte": "Discover this spectacular chamber and its impressive formations."
-  },
-
-  "lac-aux-atolls": {
-    "titre": "Atolls Lake",
-    "texte": "Admire the underground lake and its reflections, creating a unique atmosphere beneath the mountain."
-  },
-
-  "salle-du-temple-angkor": {
-    "titre": "Angkor Temple Room",
-    "texte": "A monumental chamber whose shapes evoke the famous temples of Asia, sculpted by nature over time."
-  },
-
-  "gouffre": {
-    "titre": "Abyss",
-    "texte": "The Balcony of Darkness is a natural viewpoint located at the edge of the majestic Red Dome chamber. From this impressive observation point, visitors can contemplate the endless abyss, a dizzying shaft descending deep into the heart of the mountain."
-  },
-
-  "plafond-des-excentriques": {
-    "titre": "Excentrics Ceiling",
-    "texte": "Look up and admire a fascinating phenomenon: the excentrics ceiling. Unlike classic stalactites that grow straight down, these formations extend in every direction, creating a delicate natural lacework."
-  },
-
   "navigation": {
-  "precedent": "← Previous",
-  "suivant": "Next →",
-  "changerLangue": "🌐 Change language"
-},
-
-"interface": {
-  "etape": "Step",
-  "sur": "of",
-  "erreurSalle": "Error: room not found",
-  "erreurChargement": "Loading error"
-},
-
-"accueil": {
-  "titre": "Canalettes Caves",
-  "sousTitre": "Let yourself be guided into the heart of the Catalan mountains",
-  "description": "A sound exploration of the underground wonders of the Canalettes Caves",
-  "info": "🎧 Free audio tour • 📱 Available offline"
-}
+    "precedent": "← Previous",
+    "suivant": "Next →",
+    "changerLangue": "🌐 Change language"
+  },
+  "interface": {
+    "etape": "Stage",
+    "sur": "of",
+    "erreurSalle": "Error: room not found",
+    "erreurChargement": "Loading error"
+  }
 }

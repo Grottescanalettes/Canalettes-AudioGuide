@@ -1,56 +1,84 @@
+
 {
-  "couloir-des-cupules": {
-    "titre": "Pasillo de las Cúpulas",
-    "texte": "Descubra las primeras formaciones destacadas del recorrido subterráneo."
+  "accueil": {
+    "titre": "Grutas de Canalettes",
+    "sousTitre": "Déjate guiar en el corazón de la montaña catalana",
+    "description": "Una exploración sonora de las maravillas subterráneas de las Grutas de Canalettes",
+    "info": "🎧 Visita audio gratuita • 📱 Disponible sin conexión"
   },
 
-  "salle-blanche": {
-    "titre": "Sala Blanca",
-    "texte": "Descubra esta hermosa sala y sus formaciones minerales claras, creadas durante miles de años."
-  },
+  "salles": {
+    "galerie-acces": {
+      "titre": "Galería de Acceso",
+      "texte": "Tu visita comienza en una galería de 160 metros, excavada en calizas formadas hace aproximadamente 395 millones de años.\n\nA medida que avanzas, dejas atrás el mundo exterior para adentrarte en un universo modelado por el agua, la roca y el tiempo.\n\nAquí, todo parece inmóvil. Sin embargo, la cueva continúa evolucionando, muy lentamente, al ritmo del agua que circula por el interior de la montaña."
+    },
 
-  "salle-du-balcon": {
-    "titre": "Sala del Balcón",
-    "texte": "Descubra esta espectacular sala y sus impresionantes formaciones naturales."
-  },
+    "salle-fontaine": {
+      "titre": "Sala de la Fuente",
+      "texte": "Esta sala se formó alrededor una fisura que, antiguamente, comunicaba la cavidad con la superficie del macizo calcáreo.\n\nEl agua se infiltró por ella y fue excavando progresivamente la roca, hasta dar origen a esta sala.\n\nObserve las paredes: todavía conservan las huellas de esta larga historia entre el agua y la roca."
+    },
 
-  "lac-aux-atolls": {
-    "titre": "Lago de los Atolones",
-    "texte": "Admire el lago subterráneo y sus reflejos, que crean una atmósfera única bajo la montaña."
-  },
+    "couloir-des-cupules": {
+      "titre": "El Corredor de las Cúpulas",
+      "texte": "Hace aproximadamente 10 millones de años, un río subterráneo comenzó a esculpir esta galería en el mármol.\n\nCuando Edmond Delonca y sus compañeros la exploraron en 1981, el paso estaba casi completamente colmatado por sedimentos. Fue necesario realizar un enorme trabajo para despejar la galería y hacer posible su acondicionamiento.\n\nLevante la vista.\n\nEn la bóveda y las paredes puedes observar pequeñas cavidades redondeadas conocidas como las cúpulas. Se formaron gradualmente por la acción del agua y de la erosión.\n\nCon el paso del tiempo, el agua también excavó chimeneas y galerías, transformando lentamente el interior de la montaña.\n\nPor aquel entonces, Edmond Delonca buscaba un río subterráneo.\n\nNo lo encontraría aquí...\n\nPero unos metros más adelante, realizaría un descubrimiento que cambiaría la historia de Canalettes: la Sala Blanca.",
+      "audio": "/audios/es/couloir-des-cupules.mp3"
+    },
 
-  "salle-du-temple-angkor": {
-    "titre": "Sala del Templo de Angkor",
-    "texte": "Una sala monumental cuyas formas recuerdan a los famosos templos de Asia, esculpidas lentamente por la naturaleza."
-  },
+    "salle-blanche": {
+      "titre": "Sala Blanca",
+      "texte": "Descubierta en 1982 por Edmond Delonca y Henri Salvayre, la Sala Blanca debe su nombre a la notable blancura de sus concreciones.\n\nPero fíjate bien: esta sala no es únicamente blanca.\n\nLos tonos que observas se deben, principalmente, a los óxidos presentes en los sedimentos de los estratos superiores:\n\n• Blanco: calcita relativamente pura.\n• Ocre rojo: presencia de óxidos de hierro.\n• Negro: presencia de óxidos de manganeso.\n\nUn auténtico museo subterráneo\n\nLa Sala Blanca reúne una gran variedad de formaciones:\n\nEstalactitas: cuelgan del techo.\nEstalagmitas: crecen desde el suelo.\nCortinas: se forman cuando el agua se desliza por las paredes y deposita lentamente calcita.\nColumnas: aparecen cuando una estalactita y una estalagmita acaban uniéndose.\nPozas: pequeñas balsas naturales creadas por depósitos de calcita.\nFistulosas, o «macarrones»: delicadas concreciones tubulares, huecas y especialmente frágiles.\n\nTómate unos segundos para contemplar las distintas formas que te rodean.\n\nCada una de ellas es el resultado único de la combinación entre el agua, la roca y el tiempo.\n\nUn descubrimiento difícil de alcanzar\n\nLa Sala Blanca se encuentra 12 metros por abajo que una zona más antigua de la cueva, descubierta 30 años antes.\n\nPara acceder a ella fue necesario abrir un paso bloqueado por enormes bloques desprendidos tras un derrumbe.\n\nGracias a este importante trabajo fue posible conectar distintos sectores de la cueva y abrir esta sala al público.",
+      "audio": "/audios/es/salle-blanche.mp3"
+    },
 
-  "gouffre": {
-    "titre": "Abismo",
-    "texte": "El Balcón de las Tinieblas es un mirador natural situado al borde de la majestuosa sala de la Cúpula Roja. Desde este impresionante punto de observación, los visitantes pueden contemplar el abismo sin fondo, un pozo vertiginoso que parece adentrarse en las entrañas de la montaña."
-  },
+    "salle-du-balcon": {
+      "titre": "Sala del Balcón",
+      "texte": "Ahora entras en una zona de la cueva descubierta ya en 1951.\n\nEn aquella época, los espeleólogos accedían a esta zona desde el fondo de las galerías que hoy recorre el público.\n\nSin embargo, los numerosos derrumbes dificultaban enormemente el avance y les obligaron a detener la exploración.\n\nEsta es una de las razones por las que la cercana Sala Blanca no sería descubierta hasta varias décadas después.\n\nUna sala nacida de un derrumbe\n\nLa Sala del Balcón es una auténtica sala de derrumbe.\n\nLevanta la vista: podrás distinguir una gran fisura que señala el lugar donde probablemente se encontraba el techo antes de este acontecimiento geológico, relacionado con la formación de los Pirineos.\n\nEste derrumbe abrió una inmensa cavidad, hoy dominada por un auténtico cielo de estalactitas.\n\nBajo él puede observar el característico mármol rosa de Villefranche, roca emblemática de este territorio.\n\nAl continuar hacia el Lago de los Atolones, recorrerás esta pared de mármol desnudo.\n\nPasarás bajo una impresionante losa suspendida: un fragmento de estrato desprendido de la bóveda que, con el paso del tiempo, ha quedado cementado por la calcita.\n\nTómate un momento para mirar hacia arriba: la cueva también cuenta su historia a través de sus fracturas y derrumbes.",
+      "audio": "/audios/es/salle-du-balcon.mp3"
+    },
 
-  "plafond-des-excentriques": {
-    "titre": "Techo de las Excéntricas",
-    "texte": "Levante la vista y admire un fenómeno fascinante: el techo de las excéntricas. A diferencia de las estalactitas clásicas que crecen hacia el suelo, estas formaciones se extienden en todas las direcciones creando una delicada estructura natural."
+    "armandines": {
+      "titre": "Las Armandines",
+      "texte": "Observa estas sorprendentes columnas de platillos.\n\nConocidas como las Armandines, son testigos de las variaciones climáticas y de la circulación del agua a lo largo del tiempo.\n\nSu forma se ha construido lentamente.\n\nDurante los períodos más húmedos, el agua rica en calcita circula en mayor cantidad y deposita nuevas capas minerales.\n\nCuando el clima se vuelve más seco, ese crecimiento se ralentiza.\n\nLa alternancia de estas fases ha creado los distintos platillos que hoy puedes observar.\n\nCada capa es así la huella de un período de la historia de la cueva."
+    },
+
+    "lac-aux-atolls": {
+      "titre": "El Lago de los Atolones",
+      "texte": "El Lago de los Atolones: Un Jardín Mineral\n\nAnte ti se encuentra una de las formaciones más fascinantes de las Cuevas de Canalettes.\n\nEl Lago de los Atolones recibe su nombre por las pequeñas formaciones minerales que emergen de sus aguas.\n\nEstas estructuras se han creado muy lentamente gracias al depósito continuo de carbonato cálcico sobre los bloques de roca caliza sumergidos.\n\nSus formas evocan a veces pequeños atolones de coral, o incluso a coliflores petrificadas.\n\nAquí, no hay vegetación...\n\nY sin embargo, este paisaje parece un auténtico jardín mineral.\n\nLa temperatura del agua del lago se mantiene en torno a los 10 °C durante todo el año.\n\nAunque todo parezca inmóvil, la naturaleza continua su obra, y el agua sigue depositando lentamente nuevas capas minerales.",
+      "audio": "/audios/es/lac-aux-atolls.mp3"
+    },
+
+    "petit-lac": {
+      "titre": "El pequeño lago",
+      "texte": "A menudo olvidado por los visitantes, este lago merece, sin embargo, que nos detengamos a contemplarlo.\n\nEsta parte de la cueva reúne también una gran diversidad de formaciones: estalactitas, estalagmitas, columnas y gours en el suelo, así como hermosas cortinas, más gruesas que las que han podido observar a lo largo del recorrido principal.\n\nTambién podrán encontrar las formaciones con forma de «coliflor», que ya han visto en el Lago de los Atolones.\n\nY si observan con atención, quizá descubran formaciones aún más delicadas: las estalactitas tubulares y las excéntricas, cuyas formas pueden sorprender por su finura y originalidad.\n\nTómense unos instantes para observar esta diversidad: aquí también, el agua ha dejado su huella en la roca lentamente, con el paso del tiempo."
+    },
+
+    "salle-du-temple-angkor": {
+      "titre": "La sala de Angkor",
+      "texte": "Ahora te encuentras en el corazón de las Cuevas de Canalettes, a unos 500 metros de la entrada.\n\nCon sus 60 metros de diámetro, esta inmensa sala es uno de los espacios más espectaculares del recorrido.\n\nSobre tu cabeza se elevan cerca de 300 metros de roca.\n\nImagina por un momento que una masa de roca equivalente a la Torre Eiffel te separa de la superficie.\n\nUn decorado esculpido por el tiempo\n\nLa sala se formó a lo largo de la historia geológica del macizo y, poco a poco, se fue adornando con concreciones.\n\nSu nombre hace referencia al célebre templo jemer de Angkor, en Camboya. Las impresionantes dimensiones de la sala, su arquitectura natural y las formas modeladas por las concreciones evocan, para algunos visitantes, los grandes espacios y monumentos de este emblemático lugar.\n\nAl fondo de la sala, pueden observarse los impresionantes Órganos, así como diversas formaciones que recuerdan las líneas de la Sagrada Familia, la célebre basílica concebida por el arquitecto catalán Antoni Gaudí.\n\nTambién descubrirás la Columna de Martel, llamada así en homenaje a Édouard-Alfred Martel, considerado el padre de la espeleología moderna.\n\nLos análisis realizados mediante extracción de testigos y datación por uranio-torio han permitido calcular que el núcleo de esta formación tiene una antigüedad aproximada de 350.000 años (contemporánea a la época del hombre de Tautavel).\n\nA escala de una vida humana, una duración así parece inmensa.\n\nSin embargo, para una cueva, no es más que un capítulo de una historia mucho más larga.\n\nUna sala que resuena\n\nLa Sala del Templo de Angkor posee además una acústica excepcional.\n\nA lo largo de los años ha acogido artistas y eventos musicales, entre ellos el Festival Pablo Casals de Prades, así como creaciones del compositor Daniel Tosi.\n\nEn esta inmensa sala, la cueva no se descubre únicamente con los ojos.",
+      "audio": "/audios/es/salle-du-temple-angkor.mp3"
+    },
+
+    "balcon-des-tenebres": {
+      "titre": "El balcón de las tinieblas",
+      "texte": "Un panorama vertiginoso sobre las profundidades de la Tierra\n\nEl Balcón de las Tinieblas es un promontorio natural situado en el borde de la majestuosa sala del Domo Rojo.\n\nSobre tu cabeza se encuentran las antiguas canteras de mármol de Villefranche.\n\nDesde este impresionante mirador, puedes contemplar el imponente Abismo Sin Fondo, un pozo vertiginoso que parece adentrarse directamente en las entrañas de la montaña.\n\nEstas espectaculares formaciones son el resultado de grandes movimientos geológicos ocurridos hace aproximadamente 40 millones de años.\n\nEn aquella época, las fuerzas titánicas que modelaron los Pirineos fracturaron y esculpieron el macizo, dando origen a esta gigantesca cavidad subterránea.\n\nLa bóveda del Balcón de las Tinieblas se eleva a unos 30 metros de altura, mientras que el Abismo Sin Fondo alcanza una profundidad de 40 metros.\n\nUna cueva mucho más extensa\n\nPero la exploración no termina aquí.\n\nMás allá del recorrido acondicionado para la visita, la cueva se prolonga a lo largo de más de treinta kilómetros explorados hasta la fecha.\n\nEsta red subterránea alberga galerías misteriosas, ríos subterráneos y numerosas formaciones minerales.\n\nEl recorrido que acabas de descubrir representa tan solo una pequeña parte del inmenso mundo subterráneo que se extiende bajo la montaña.\n\nEl resto puede descubrirse practicando espeleología."
+    },
+
+    "plafond-des-excentriques": {
+      "titre": "El Techo de las Excéntricas",
+      "texte": "El Techo de las Excéntricas\n\nPara terminar tu viaje, levanta la vista.\n\nAquí puedes observar las excéntricas, sorprendentes concreciones cuyo crecimiento no sigue la dirección habitual de las estalactitas.\n\nEn lugar de desarrollarse simplemente hacia abajo, pueden crecer en múltiples direcciones, formando filamentos y figuras de aspecto inesperado.\n\nSu crecimiento depende de diversos factores: la circulación del agua a través de diminutas fisuras y conductos de la roca, los movimientos del aire y la presencia de minerales.\n\nCon el paso del tiempo, estos depósitos de calcita dibujan una auténtica red mineral.\n\nObserva con atención...\n\nQuizá distingas un caballo de cristal, un nudo de hada, un trapecio...\n\nO tal vez veas algo completamente diferente.\n\nAquí, es tu imaginación la que pone el punto final a la obra.\n\nEl final del viaje\n\nTu descubrimiento de las Cuevas de Canalettes termina aquí.\n\nA lo largo del recorrido, ha explorado una pequeña parte de este mundo subterráneo modelado por el agua, la roca y el tiempo.\n\nDesde las primeras exploraciones hasta los descubrimientos de Edmond Delonca y sus compañeros de aventura, desde las grandes salas hasta las concreciones más delicadas,\n\ncada formación cuenta una historia que se mide en miles, y a veces en millones de años.\n\nY sin embargo, la cueva sigue viva.\n\nEl agua continúa recorriendo la montaña y depositando, de forma casi imperceptible nuevas capas de calcita que siguen transformando lentamente, este paisaje subterráneo.\n\nSolo ha descubierto una parte de lo que se esconde bajo tus pies.\n\nPor eso, antes de regresar a la luz del día, tómate un último instante para mirar a tu alrededor...\n\nY recuerde: aquí, el tiempo no se mide en años, sino en millones de años.\n\nGracias por tu visita a las Cuevas de Canalettes."
+    }
   },
 
   "navigation": {
-  "precedent": "← Anterior",
-  "suivant": "Siguiente →",
-  "changerLangue": "🌐 Cambiar idioma"
-},
+    "precedent": "← Anterior",
+    "suivant": "Siguiente →",
+    "changerLangue": "🌐 Cambiar idioma"
+  },
 
-"interface": {
-  "etape": "Etapa",
-  "sur": "de",
-  "erreurSalle": "Error: sala no encontrada",
-  "erreurChargement": "Error de carga"
-},
-
-"accueil": {
-  "titre": "Grutas de Canalettes",
-  "sousTitre": "Déjate guiar en el corazón de la montaña catalana",
-  "description": "Una exploración sonora de las maravillas subterráneas de las Grutas de Canalettes",
-  "info": "🎧 Visita audio gratuita • 📱 Disponible sin conexión"
-}
+  "interface": {
+    "etape": "Etapa",
+    "sur": "de",
+    "erreurSalle": "Error: sala no encontrada",
+    "erreurChargement": "Error de carga"
+  }
 }
