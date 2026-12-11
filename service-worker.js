@@ -1,15 +1,10 @@
 
-const APP_CACHE = "canalettes-app-v40";
+const APP_CACHE = "canalettes-app-v41";
 const LANGUAGE_CACHE_PREFIX = "canalettes-lang-";
-
-/*
-  RESSOURCES ESSENTIELLES DE L'APPLICATION
-*/
 
 const FILES_TO_CACHE = [
   "/",
   "/index.html",
-
   "/style.css",
   "/script.js",
   "/langue.js",
@@ -24,7 +19,6 @@ const FILES_TO_CACHE = [
   "/langues/russe.html",
 
   "/salles/salle.html",
-
   "/textes/fr.json",
 
   "/images/icon-192.png",
@@ -68,7 +62,6 @@ self.addEventListener("activate", event => {
       );
 
       await self.clients.claim();
-
     })
   );
 });
@@ -98,7 +91,6 @@ async function trouverDansCachesLangues(request) {
       if (response) {
         return response;
       }
-
     }
 
   } catch (error) {
@@ -107,7 +99,6 @@ async function trouverDansCachesLangues(request) {
       "Erreur de lecture des caches de langues :",
       error
     );
-
   }
 
   return null;
@@ -128,7 +119,6 @@ function reponseHorsConnexion() {
       }
     }
   );
-
 }
 
 
@@ -181,13 +171,10 @@ async function gererRessourceLangue(request) {
         "Erreur de lecture du cache principal :",
         cacheError
       );
-
     }
 
     return reponseHorsConnexion();
-
   }
-
 }
 
 
@@ -196,35 +183,37 @@ async function gererRessourceLangue(request) {
 async function gererRessourceApplication(request) {
 
   /*
-    Pour une navigation vers une page HTML,
-    on recherche d'abord dans le cache principal,
-    puis dans les caches de langues.
+    1. Recherche dans le cache principal.
+  */
+
+  try {
+
+    const appCache = await caches.open(APP_CACHE);
+
+    const cachedResponse = await appCache.match(
+      request,
+      { ignoreSearch: true }
+    );
+
+    if (cachedResponse) {
+      return cachedResponse;
+    }
+
+  } catch (error) {
+
+    console.error(
+      "Erreur de lecture du cache principal :",
+      error
+    );
+  }
+
+
+  /*
+    2. Pour une page HTML, recherche dans
+       les caches propres aux langues.
   */
 
   if (request.mode === "navigate") {
-
-    try {
-
-      const appCache = await caches.open(APP_CACHE);
-
-      const appResponse = await appCache.match(
-        request,
-        { ignoreSearch: true }
-      );
-
-      if (appResponse) {
-        return appResponse;
-      }
-
-    } catch (error) {
-
-      console.error(
-        "Erreur de lecture du cache principal :",
-        error
-      );
-
-    }
-
 
     const languageResponse =
       await trouverDansCachesLangues(request);
@@ -232,12 +221,39 @@ async function gererRessourceApplication(request) {
     if (languageResponse) {
       return languageResponse;
     }
+  }
 
 
-    /*
-      Si la page demandée est introuvable,
-      on essaie de retrouver l'accueil.
-    */
+  /*
+    3. Si la page n'est pas en cache,
+       on essaie impérativement Internet.
+  */
+
+  try {
+
+    const response = await fetch(request);
+
+    if (response.ok) {
+      return response;
+    }
+
+    return response;
+
+  } catch (error) {
+
+    console.warn(
+      "Ressource indisponible hors connexion :",
+      request.url
+    );
+  }
+
+
+  /*
+    4. En dernier recours, retour à l'accueil
+       uniquement si la navigation est hors ligne.
+  */
+
+  if (request.mode === "navigate") {
 
     try {
 
@@ -261,57 +277,10 @@ async function gererRessourceApplication(request) {
         "Impossible de retrouver la page d'accueil :",
         error
       );
-
     }
-
-    return reponseHorsConnexion();
-
   }
 
-
-  /*
-    Pour les autres ressources :
-    cache principal, puis réseau.
-  */
-
-  try {
-
-    const appCache = await caches.open(APP_CACHE);
-
-    const cachedResponse = await appCache.match(
-      request,
-      { ignoreSearch: true }
-    );
-
-    if (cachedResponse) {
-      return cachedResponse;
-    }
-
-  } catch (error) {
-
-    console.error(
-      "Erreur de lecture du cache principal :",
-      error
-    );
-
-  }
-
-
-  try {
-
-    return await fetch(request);
-
-  } catch (error) {
-
-    console.warn(
-      "Ressource indisponible hors connexion :",
-      request.url
-    );
-
-    return reponseHorsConnexion();
-
-  }
-
+  return reponseHorsConnexion();
 }
 
 
@@ -352,5 +321,4 @@ self.addEventListener("fetch", event => {
   event.respondWith(
     gererRessourceApplication(request)
   );
-
 });
