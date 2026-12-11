@@ -1,5 +1,5 @@
 
-const APP_CACHE = "canalettes-app-v39";
+const APP_CACHE = "canalettes-app-v40";
 const LANGUAGE_CACHE_PREFIX = "canalettes-lang-";
 
 /*
@@ -33,49 +33,34 @@ const FILES_TO_CACHE = [
 ];
 
 
-/* ==================================================
-   INSTALLATION
-================================================== */
+/* INSTALLATION */
 
 self.addEventListener("install", event => {
-
   event.waitUntil(
     caches.open(APP_CACHE).then(async cache => {
       await cache.addAll(FILES_TO_CACHE);
       await self.skipWaiting();
     })
   );
-
 });
 
 
-/* ==================================================
-   ACTIVATION
-================================================== */
+/* ACTIVATION */
 
 self.addEventListener("activate", event => {
-
   event.waitUntil(
-
     caches.keys().then(async cacheNames => {
 
       const oldCaches = cacheNames.filter(name => {
-
-        const isCanalettesCache =
-          name.startsWith("canalettes-");
-
-        const isCurrentAppCache =
-          name === APP_CACHE;
-
-        const isLanguageCache =
-          name.startsWith(LANGUAGE_CACHE_PREFIX);
+        const isCanalettesCache = name.startsWith("canalettes-");
+        const isCurrentAppCache = name === APP_CACHE;
+        const isLanguageCache = name.startsWith(LANGUAGE_CACHE_PREFIX);
 
         return (
           isCanalettesCache &&
           !isCurrentAppCache &&
           !isLanguageCache
         );
-
       });
 
       await Promise.all(
@@ -85,15 +70,11 @@ self.addEventListener("activate", event => {
       await self.clients.claim();
 
     })
-
   );
-
 });
 
 
-/* ==================================================
-   RECHERCHE DANS LES CACHES DE LANGUES
-================================================== */
+/* RECHERCHE DANS LES CACHES DE LANGUES */
 
 async function trouverDansCachesLangues(request) {
 
@@ -101,8 +82,8 @@ async function trouverDansCachesLangues(request) {
 
     const cacheNames = await caches.keys();
 
-    const languageCaches = cacheNames.filter(name =>
-      name.startsWith(LANGUAGE_CACHE_PREFIX)
+    const languageCaches = cacheNames.filter(
+      name => name.startsWith(LANGUAGE_CACHE_PREFIX)
     );
 
     for (const cacheName of languageCaches) {
@@ -130,13 +111,10 @@ async function trouverDansCachesLangues(request) {
   }
 
   return null;
-
 }
 
 
-/* ==================================================
-   RÉPONSE HORS CONNEXION
-================================================== */
+/* RÉPONSE HORS CONNEXION */
 
 function reponseHorsConnexion() {
 
@@ -154,9 +132,7 @@ function reponseHorsConnexion() {
 }
 
 
-/* ==================================================
-   RESSOURCES TEXTES ET AUDIOS
-================================================== */
+/* TEXTES ET AUDIOS */
 
 async function gererRessourceLangue(request) {
 
@@ -215,11 +191,88 @@ async function gererRessourceLangue(request) {
 }
 
 
-/* ==================================================
-   AUTRES RESSOURCES DE L'APPLICATION
-================================================== */
+/* AUTRES RESSOURCES ET PAGES HTML */
 
 async function gererRessourceApplication(request) {
+
+  /*
+    Pour une navigation vers une page HTML,
+    on recherche d'abord dans le cache principal,
+    puis dans les caches de langues.
+  */
+
+  if (request.mode === "navigate") {
+
+    try {
+
+      const appCache = await caches.open(APP_CACHE);
+
+      const appResponse = await appCache.match(
+        request,
+        { ignoreSearch: true }
+      );
+
+      if (appResponse) {
+        return appResponse;
+      }
+
+    } catch (error) {
+
+      console.error(
+        "Erreur de lecture du cache principal :",
+        error
+      );
+
+    }
+
+
+    const languageResponse =
+      await trouverDansCachesLangues(request);
+
+    if (languageResponse) {
+      return languageResponse;
+    }
+
+
+    /*
+      Si la page demandée est introuvable,
+      on essaie de retrouver l'accueil.
+    */
+
+    try {
+
+      const appCache = await caches.open(APP_CACHE);
+
+      const accueil = await appCache.match("/");
+
+      if (accueil) {
+        return accueil;
+      }
+
+      const index = await appCache.match("/index.html");
+
+      if (index) {
+        return index;
+      }
+
+    } catch (error) {
+
+      console.error(
+        "Impossible de retrouver la page d'accueil :",
+        error
+      );
+
+    }
+
+    return reponseHorsConnexion();
+
+  }
+
+
+  /*
+    Pour les autres ressources :
+    cache principal, puis réseau.
+  */
 
   try {
 
@@ -243,6 +296,7 @@ async function gererRessourceApplication(request) {
 
   }
 
+
   try {
 
     return await fetch(request);
@@ -254,40 +308,6 @@ async function gererRessourceApplication(request) {
       request.url
     );
 
-    /*
-      Si le navigateur demande une page,
-      on essaie de fournir la page d'accueil.
-    */
-
-    if (request.mode === "navigate") {
-
-      try {
-
-        const appCache = await caches.open(APP_CACHE);
-
-        const accueil = await appCache.match("/");
-
-        if (accueil) {
-          return accueil;
-        }
-
-        const index = await appCache.match("/index.html");
-
-        if (index) {
-          return index;
-        }
-
-      } catch (cacheError) {
-
-        console.error(
-          "Impossible de retrouver la page d'accueil :",
-          cacheError
-        );
-
-      }
-
-    }
-
     return reponseHorsConnexion();
 
   }
@@ -295,9 +315,7 @@ async function gererRessourceApplication(request) {
 }
 
 
-/* ==================================================
-   INTERCEPTION DES REQUÊTES
-================================================== */
+/* INTERCEPTION DES REQUÊTES */
 
 self.addEventListener("fetch", event => {
 
@@ -309,51 +327,27 @@ self.addEventListener("fetch", event => {
 
   const url = new URL(request.url);
 
-  /*
-    On ne gère que les ressources du même site.
-  */
-
   if (url.origin !== self.location.origin) {
     return;
   }
-
-  /*
-    Ne pas intercepter le fichier du Service Worker.
-  */
 
   if (url.pathname.endsWith("/service-worker.js")) {
     return;
   }
 
-  /*
-    TEXTES
-  */
-
   if (url.pathname.includes("/textes/")) {
-
     event.respondWith(
       gererRessourceLangue(request)
     );
-
     return;
   }
-
-  /*
-    AUDIOS
-  */
 
   if (url.pathname.includes("/audios/")) {
-
     event.respondWith(
       gererRessourceLangue(request)
     );
-
     return;
   }
-
-  /*
-    AUTRES RESSOURCES
-  */
 
   event.respondWith(
     gererRessourceApplication(request)

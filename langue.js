@@ -375,6 +375,13 @@ async function initialiserTelechargementLangue(langue) {
 
             const urlJSON = "/textes/" + langue + ".json";
 
+            /*
+              On mémorise également la page HTML
+              de la langue actuellement affichée.
+            */
+
+            const urlPageLangue = window.location.pathname;
+
             const resultatJSON = await telechargerFichier(
                 cache,
                 urlJSON,
@@ -419,6 +426,7 @@ async function initialiserTelechargementLangue(langue) {
 
             const fichiers = [
                 urlJSON,
+                urlPageLangue,
                 ...audiosUniques
             ];
 
@@ -434,6 +442,39 @@ async function initialiserTelechargementLangue(langue) {
                 fichiersTraites + " / " + fichiers.length +
                 " — " + formaterTaille(tailleTotale);
 
+
+            /*
+              On télécharge la page HTML du parcours.
+              Elle est obligatoire pour utiliser la langue
+              hors connexion.
+            */
+
+            const resultatPage = await telechargerFichier(
+                cache,
+                urlPageLangue,
+                true
+            );
+
+            if (!resultatPage.telecharge) {
+                throw new Error("Page HTML de langue indisponible.");
+            }
+
+            tailleTotale += resultatPage.taille;
+            fichiersTraites++;
+
+            progression.value =
+                (fichiersTraites / fichiers.length) * 100;
+
+            details.textContent =
+                traductions.fichiers + " : " +
+                fichiersTraites + " / " + fichiers.length +
+                " — " + formaterTaille(tailleTotale);
+
+
+            /*
+              Téléchargement des audios disponibles.
+              Les audios absents du serveur sont ignorés.
+            */
 
             for (const audio of audiosUniques) {
 
