@@ -1,5 +1,5 @@
 
-const APP_CACHE = "canalettes-app-v41";
+const APP_CACHE = "canalettes-app-v42";
 const LANGUAGE_CACHE_PREFIX = "canalettes-lang-";
 
 const FILES_TO_CACHE = [
@@ -27,34 +27,107 @@ const FILES_TO_CACHE = [
 ];
 
 
+/* RECHERCHE AVEC ADRESSES ALTERNATIVES */
+
+function obtenirAdressesAlternatives(request) {
+
+  const url = new URL(request.url);
+  const adresses = [];
+
+  if (url.pathname === "/salles/salle") {
+
+    url.pathname = "/salles/salle.html";
+    adresses.push(url.href);
+
+  } else if (url.pathname === "/salles/salle.html") {
+
+    url.pathname = "/salles/salle";
+    adresses.push(url.href);
+
+  }
+
+  return adresses;
+}
+
+
+async function rechercherDansCache(cache, request) {
+
+  // Recherche avec l'adresse demandée.
+
+  let response = await cache.match(
+    request,
+    { ignoreSearch: true }
+  );
+
+  if (response) {
+    return response;
+  }
+
+  // Recherche avec l'adresse alternative.
+
+  const adressesAlternatives =
+    obtenirAdressesAlternatives(request);
+
+  for (const adresse of adressesAlternatives) {
+
+    response = await cache.match(
+      adresse,
+      { ignoreSearch: true }
+    );
+
+    if (response) {
+      return response;
+    }
+  }
+
+  return null;
+}
+
+
 /* INSTALLATION */
 
 self.addEventListener("install", event => {
+
   event.waitUntil(
+
     caches.open(APP_CACHE).then(async cache => {
+
       await cache.addAll(FILES_TO_CACHE);
+
       await self.skipWaiting();
+
     })
+
   );
+
 });
 
 
 /* ACTIVATION */
 
 self.addEventListener("activate", event => {
+
   event.waitUntil(
+
     caches.keys().then(async cacheNames => {
 
       const oldCaches = cacheNames.filter(name => {
-        const isCanalettesCache = name.startsWith("canalettes-");
-        const isCurrentAppCache = name === APP_CACHE;
-        const isLanguageCache = name.startsWith(LANGUAGE_CACHE_PREFIX);
+
+        const isCanalettesCache =
+          name.startsWith("canalettes-");
+
+        const isCurrentAppCache =
+          name === APP_CACHE;
+
+        const isLanguageCache =
+          name.startsWith(LANGUAGE_CACHE_PREFIX);
 
         return (
           isCanalettesCache &&
           !isCurrentAppCache &&
           !isLanguageCache
         );
+
       });
 
       await Promise.all(
@@ -62,8 +135,11 @@ self.addEventListener("activate", event => {
       );
 
       await self.clients.claim();
+
     })
+
   );
+
 });
 
 
@@ -83,14 +159,15 @@ async function trouverDansCachesLangues(request) {
 
       const cache = await caches.open(cacheName);
 
-      const response = await cache.match(
-        request,
-        { ignoreSearch: true }
+      const response = await rechercherDansCache(
+        cache,
+        request
       );
 
       if (response) {
         return response;
       }
+
     }
 
   } catch (error) {
@@ -99,6 +176,7 @@ async function trouverDansCachesLangues(request) {
       "Erreur de lecture des caches de langues :",
       error
     );
+
   }
 
   return null;
@@ -119,6 +197,7 @@ function reponseHorsConnexion() {
       }
     }
   );
+
 }
 
 
@@ -156,9 +235,9 @@ async function gererRessourceLangue(request) {
 
       const appCache = await caches.open(APP_CACHE);
 
-      const appResponse = await appCache.match(
-        request,
-        { ignoreSearch: true }
+      const appResponse = await rechercherDansCache(
+        appCache,
+        request
       );
 
       if (appResponse) {
@@ -171,10 +250,13 @@ async function gererRessourceLangue(request) {
         "Erreur de lecture du cache principal :",
         cacheError
       );
+
     }
 
     return reponseHorsConnexion();
+
   }
+
 }
 
 
@@ -183,16 +265,17 @@ async function gererRessourceLangue(request) {
 async function gererRessourceApplication(request) {
 
   /*
-    1. Recherche dans le cache principal.
+    1. Recherche dans le cache principal,
+       avec prise en compte des deux adresses.
   */
 
   try {
 
     const appCache = await caches.open(APP_CACHE);
 
-    const cachedResponse = await appCache.match(
-      request,
-      { ignoreSearch: true }
+    const cachedResponse = await rechercherDansCache(
+      appCache,
+      request
     );
 
     if (cachedResponse) {
@@ -205,6 +288,7 @@ async function gererRessourceApplication(request) {
       "Erreur de lecture du cache principal :",
       error
     );
+
   }
 
 
@@ -221,21 +305,18 @@ async function gererRessourceApplication(request) {
     if (languageResponse) {
       return languageResponse;
     }
+
   }
 
 
   /*
     3. Si la page n'est pas en cache,
-       on essaie impérativement Internet.
+       on essaie Internet.
   */
 
   try {
 
     const response = await fetch(request);
-
-    if (response.ok) {
-      return response;
-    }
 
     return response;
 
@@ -245,6 +326,7 @@ async function gererRessourceApplication(request) {
       "Ressource indisponible hors connexion :",
       request.url
     );
+
   }
 
 
@@ -277,10 +359,13 @@ async function gererRessourceApplication(request) {
         "Impossible de retrouver la page d'accueil :",
         error
       );
+
     }
+
   }
 
   return reponseHorsConnexion();
+
 }
 
 
@@ -305,20 +390,25 @@ self.addEventListener("fetch", event => {
   }
 
   if (url.pathname.includes("/textes/")) {
+
     event.respondWith(
       gererRessourceLangue(request)
     );
+
     return;
   }
 
   if (url.pathname.includes("/audios/")) {
+
     event.respondWith(
       gererRessourceLangue(request)
     );
+
     return;
   }
 
   event.respondWith(
     gererRessourceApplication(request)
   );
+
 });
